@@ -6,7 +6,7 @@
 
 ## Hey, I’m Yehan.
 
-**[▶ Try my live experiment](https://yehann-dev.github.io/second-look/#limit)**　 · 　[Read the research](#dermaai)　 · 　[See my team contributions](#building-with-teams)
+**[▶ Live demo](https://yehann-dev.github.io/second-look/#limit)**　 · 　[Languages](#languages-and-tools)　 · 　[How I work](#how-i-work)　 · 　[Papers](#research-papers)　 · 　[Team projects](#building-with-teams)
 
 I’m a Computer Science graduate from Sri Lanka with **First Class Honours from the University of Plymouth**. I work across machine learning, business analysis and software development. My favourite part of a project is finding the question that changes what we build.
 
@@ -23,15 +23,58 @@ The fashion predictions are simulated. The question came from my final year proj
 
 </details>
 
+## Languages and tools
+
+| What I build | What I use | Explore the work |
+| :--- | :--- | :--- |
+| Image classifiers | `Python` · TensorFlow · Keras · Flask | [DermaAI](#dermaai) |
+| Browser tools | `JavaScript` · HTML · CSS · Node.js | [Second Look](#second-look) |
+| Mobile interfaces | `TypeScript` · React Native | [Lecture scheduling](https://github.com/NSBM-Y2S2-CGP-81/nsbm_sa_client/pull/27/files) |
+| Mobile apps | `Dart` · Flutter · Firebase | [Saved recipes](https://github.com/buzzaaaaar/recipe-app-mad/pull/2/files) |
+| Relational databases | `SQL` · SQL Server · SQLite | [Self checkout](https://github.com/z3r0n3br4instorm/IMR-Project-PUSL2019) |
+| Management reports | `DAX` · Power BI · Excel | [How I check a report](#how-i-work) |
+| Membership workflows | `JavaScript` · Google Apps Script · Sheets | [NSBM Speakers’ Club](#from-the-stage-to-the-spreadsheet) |
+
+## How I work
+
+<details>
+<summary><b>01　Business analysis　/　What does this number include?</b></summary>
+
+When I built a management dashboard in Power BI, I clarified the reporting rules, checked the source records and wrote the measures in DAX. My test for a useful report is simple. If two people select the same filters, will they agree on what the total includes?
+
+</details>
+
+<details>
+<summary><b>02　Machine learning　/　Could the model have seen this before?</b></summary>
+
+Two photographs of the same lesion can look like separate examples. In DermaAI I kept them in the same fold. I compared models across five folds and three random seeds, then checked recall for each class. The dataset has no patient identifiers, so I can only confirm separation by lesion.
+
+[Read the evaluation method](https://github.com/YehanN-dev/DermaAI_DiagnosticTool_PUSL3190/blob/master/MODEL_CARD.md)
+
+</details>
+
+<details>
+<summary><b>03　Software testing　/　Does the shortcut give the right answer?</b></summary>
+
+Second Look uses binary search to find the highest confidence cutoff that fits a team’s review limit. I checked that shortcut against all 101 whole percentage cutoffs for every limit from 0 to 1,200. I also tested what happens when two predictions have the same score.
+
+[Inspect the tests](https://github.com/YehanN-dev/second-look/blob/main/engine.test.js)　 · 　[Try a limit of 100](https://yehann-dev.github.io/second-look/#limit)
+
+</details>
+
 ## DermaAI
 
-**Computer vision research**　·　Independent final year project　·　Python, TensorFlow, Flask
+**Computer vision research**　·　Independent project　·　Python, TensorFlow, Flask
 
-I trained MobileNetV2 to classify dermoscopic images across seven categories. I built a Flask interface with Grad CAM heatmaps to show which regions influenced a prediction.
+I started with MobileNetV2 for my final year project and built a Flask interface with Grad-CAM heatmaps. For version 2, I adapted a pretrained EfficientNetV2-B2 model to classify dermoscopic images across seven categories.
+
+In repeated internal cross validation, the new model achieved a mean macro F1 of **0.675** compared with **0.480** for the MobileNetV2 baseline. On a previously used test set, its top prediction still missed **86 of 184** melanoma images.
+
+*The original university prototype*
 
 <a href="./assets/dermaai_upload_screen.png"><img src="./assets/dermaai_upload_screen.png" width="32%" alt="DermaAI image upload"></a> <a href="./assets/dermaai_result_screen.png"><img src="./assets/dermaai_result_screen.png" width="32%" alt="Class scores and prediction"></a> <a href="./assets/dermaai_gradcam_screen.png"><img src="./assets/dermaai_gradcam_screen.png" width="32%" alt="Grad CAM heatmap"></a>
 
-**Overall accuracy rose from 61.7% to 64.2%. Would you choose the later model?**
+**In the original model, overall accuracy rose from 61.7% to 64.2%. Would you choose the later model?**
 
 <details>
 <summary><b>Reveal what happened to melanoma recall</b></summary>
@@ -41,13 +84,13 @@ I trained MobileNetV2 to classify dermoscopic images across seven categories. I 
 | Overall accuracy | 61.7% | **64.2%** |
 | Melanoma recall | 66.3% | **43.5%** |
 
-The final model missed 104 of 184 melanoma images. I documented the failure, the limits of the test set and the confidence rules in the model card.
+The university model missed 104 of 184 melanoma images. I documented the failure, the limits of the test set and the confidence rules in the model card.
 
 </details>
 
 DermaAI is an academic prototype with no clinical validation.
 
-[**Explore DermaAI ↗**](https://github.com/YehanN-dev/DermaAI_DiagnosticTool_PUSL3190)　 · 　[Read the model card](https://github.com/YehanN-dev/DermaAI_DiagnosticTool_PUSL3190/blob/master/MODEL_CARD.md)
+[**Explore DermaAI ↗**](https://github.com/YehanN-dev/DermaAI_DiagnosticTool_PUSL3190)　 · 　[University model](https://github.com/YehanN-dev/DermaAI_DiagnosticTool_PUSL3190/blob/master/docs/MODEL_CARD_v1.md)　 · 　[Version 2 model card](https://github.com/YehanN-dev/DermaAI_DiagnosticTool_PUSL3190/blob/master/MODEL_CARD.md)
 
 ## Second Look
 
@@ -77,6 +120,25 @@ The 40% cutoff leaves one slot free. The next whole percentage point would take 
 </details>
 
 [**Explore Second Look ↗**](https://github.com/YehanN-dev/second-look)　 · 　[Download the demo](https://github.com/YehanN-dev/second-look/archive/refs/heads/main.zip)　 · 　[Inspect the tests](https://github.com/YehanN-dev/second-look/blob/main/engine.test.js)
+
+## Research papers
+
+**Can a smaller model give a better answer about your university?**
+
+For our [IEEE ICARC 2026 paper](https://doi.org/10.1109/ICARC68737.2026.11453838), we tested lightweight systems that retrieve university information before answering a question. We compared their factual accuracy, hallucinations and response times with those of commercial language models.
+
+<details>
+<summary><b>Two more questions I explored with coauthors in 2025</b></summary>
+
+**ICTAR　/　How should a language model respond to a user’s tone?**
+
+We investigated whether sentiment predictions from DistilBERT could guide how a model generates a reply. We examined temperature, top p, top k and repetition penalties.
+
+**NSRSIT　/　How can retrieval improve answers for students?**
+
+We reviewed 42 papers to explore how language models can use retrieved information to answer questions about student services.
+
+</details>
 
 ## Building with teams
 
