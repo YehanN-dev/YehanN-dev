@@ -6,7 +6,7 @@
 
 ## Hey, I’m Yehan.
 
-**[▶ Live demo](https://yehann-dev.github.io/second-look/#limit)**　 · 　[Languages](#languages-and-tools)　 · 　[How I work](#how-i-work)　 · 　[Papers](#research-papers)　 · 　[Team projects](#building-with-teams)
+**[▶ Aftertone](https://yehann-dev.github.io/aftertone/)**　 · 　**[▶ Second Look](https://yehann-dev.github.io/second-look/#limit)**　 · 　[Languages](#languages-and-tools)　 · 　[How I work](#how-i-work)　 · 　[Papers](#research-papers)　 · 　[Team projects](#building-with-teams)
 
 I’m a Computer Science graduate from Sri Lanka with **First Class Honours from the University of Plymouth**. I work across machine learning, business analysis and software development. My favourite part of a project is finding the question that changes what we build.
 
@@ -28,7 +28,7 @@ The fashion predictions are simulated. The question came from my final year proj
 | What I build | What I use | Explore the work |
 | :--- | :--- | :--- |
 | Image classifiers | `Python` · TensorFlow · Keras · Flask | [DermaAI](#dermaai) |
-| Browser tools | `JavaScript` · HTML · CSS · Node.js | [Second Look](#second-look) |
+| Browser tools | `JavaScript` · HTML · CSS · Node.js | [Aftertone](#aftertone) · [Second Look](#second-look) |
 | Mobile interfaces | `TypeScript` · React Native | [Lecture scheduling](https://github.com/NSBM-Y2S2-CGP-81/nsbm_sa_client/pull/27/files) |
 | Mobile apps | `Dart` · Flutter · Firebase | [Saved recipes](https://github.com/buzzaaaaar/recipe-app-mad/pull/2/files) |
 | Relational databases | `SQL` · SQL Server · SQLite | [Self checkout](https://github.com/z3r0n3br4instorm/IMR-Project-PUSL2019) |
@@ -121,6 +121,27 @@ The 40% cutoff leaves one slot free. The next whole percentage point would take 
 
 [**Explore Second Look ↗**](https://github.com/YehanN-dev/second-look)　 · 　[Download the demo](https://github.com/YehanN-dev/second-look/archive/refs/heads/main.zip)　 · 　[Inspect the tests](https://github.com/YehanN-dev/second-look/blob/main/engine.test.js)
 
+## Aftertone
+
+**Interactive writing studio**　·　Personal project　·　JavaScript, Canvas, Node.js, Playwright
+
+When I’m speaking, I can pause before a word or hold a syllable a little longer. When I’m texting, sometimes I just add two more letters.
+
+[![Aftertone showing the coffee example and the writing cues behind its reading](https://raw.githubusercontent.com/YehanN-dev/aftertone/main/site/share.png)](https://yehann-dev.github.io/aftertone/)
+
+**[Open Coffee in the studio ↗](https://yehann-dev.github.io/aftertone/)** and change `orderrr` to `order`. Keep the emoji and the exclamation mark. What do you hear differently?
+
+<details>
+<summary><b>See what changed and what I tested</b></summary>
+
+The reading moves from **Playful warmth** to **Quiet warmth**. Only one of eight writing cues changes. I wrote a [regression test](https://github.com/YehanN-dev/aftertone/blob/main/tests/engine.test.cjs) to check the reading and the seven cues that stay the same.
+
+That still leaves a question only the writer can answer. **What did I mean?** In [My voice](https://yehann-dev.github.io/aftertone/#voice), you can see how often you chose each label in Studio. After three examples for one audience, Aftertone compares new drafts with those patterns. The labels and numbers stay in the tab until you clear them or reload.
+
+</details>
+
+[**Compare both drafts ↗**](https://yehann-dev.github.io/aftertone/#compare)　 · 　[Explore Aftertone](https://github.com/YehanN-dev/aftertone#readme)　 · 　[Read the research notes](https://github.com/YehanN-dev/aftertone/blob/main/docs/Research.md)
+
 ## Research papers
 
 **Can a smaller model give a better answer about your university?**
@@ -183,4 +204,4 @@ As Vice President of Memberships at the **NSBM Speakers’ Club**, I worked on t
 
 I also served as President of the **English Literary Association**. Public speaking still shapes how I present technical work. I want someone looking at a chart to understand what decision it changes and where the evidence runs out.
 
-[**Back to the experiment ↑**](#second-look)　 · 　[**Let’s connect on LinkedIn ↗**](https://www.linkedin.com/in/yehan-namarathna/)
+[**Second Look ↑**](#second-look)　 · 　[**Aftertone ↑**](#aftertone)　 · 　[**Let’s connect on LinkedIn ↗**](https://www.linkedin.com/in/yehan-namarathna/)
